@@ -158,6 +158,7 @@ jobs:
 
   xcode-build:
     name: Xcode Project Build
+    if: github.event.pull_request.head.repo.full_name == github.repository
     runs-on: [self-hosted, macos, "goldengate", "ARM64"]
     steps:
       - name: Checkout repo
